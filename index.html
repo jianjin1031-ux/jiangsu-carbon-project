@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国网江苏避免碳排放项目 - PPT美化方案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+        .slide {
+            width: 1280px;
+            height: 720px;
+            margin: 40px auto;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            page-break-after: always;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #009944 0%, #00c853 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .timeline-line {
+            background: linear-gradient(to right, #009944, #00c853);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 153, 68, 0.2);
+        }
+        .glow-green {
+            box-shadow: 0 0 20px rgba(0, 153, 68, 0.3);
+        }
+        .bg-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .formula-box {
+            background: linear-gradient(135deg, rgba(0,153,68,0.1) 0%, rgba(0,200,83,0.05) 100%);
+            border-left: 4px solid #009944;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 py-10">
+
+<!-- Slide 2: 项目交付物总览 (原第二页) -->
+<div class="slide bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white relative">
+    <div class="absolute inset-0 bg-pattern"></div>
+    <div class="absolute top-0 right-0 w-96 h-96 bg-green-500 rounded-full filter blur-3xl opacity-10"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-blue-500 rounded-full filter blur-3xl opacity-10"></div>
+    
+    <div class="relative z-10 h-full flex flex-col p-16">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-2 h-12 bg-gradient-to-b from-green-400 to-green-600 rounded-full"></div>
+            <h1 class="text-4xl font-bold tracking-wide">项目交付成果</h1>
+            <span class="ml-auto text-green-400 text-sm font-medium tracking-widest uppercase">Deliverables</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-8 flex-1">
+            <!-- 交付物1 -->
+            <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 card-hover relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-green-500/20 rounded-full -mr-16 -mt-16 blur-2xl group-hover:bg-green-500/30 transition-all"></div>
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center mb-6 text-2xl font-bold">01</div>
+                <h3 class="text-xl font-bold mb-3 text-green-400">实施方案</h3>
+                <p class="text-gray-300 text-sm leading-relaxed mb-4">《国网江苏电力避免排放核算试点实施方案》</p>
+                <div class="flex items-center gap-2 text-xs text-gray-400">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>3月31日前完成</span>
+                </div>
+            </div>
+
+            <!-- 交付物2 -->
+            <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 card-hover relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/20 rounded-full -mr-16 -mt-16 blur-2xl group-hover:bg-blue-500/30 transition-all"></div>
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mb-6 text-2xl font-bold">02</div>
+                <h3 class="text-xl font-bold mb-3 text-blue-400">核算报告</h3>
+                <p class="text-gray-300 text-sm leading-relaxed mb-4">《国网江苏电力避免排放核算报告（初稿）》</p>
+                <div class="flex items-center gap-2 text-xs text-gray-400">
+                    <i class="fas fa-chart-line"></i>
+                    <span>含试点场景核算模型V1.0</span>
+                </div>
+            </div>
+
+            <!-- 交付物3 -->
+            <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 card-hover relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-purple-500/20 rounded-full -mr-16 -mt-16 blur-2xl group-hover:bg-purple-500/30 transition-all"></div>
+                <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center mb-6 text-2xl font-bold">03</div>
+                <h3 class="text-xl font-bold mb-3 text-purple-400">白皮书发布</h3>
+                <p class="text-gray-300 text-sm leading-relaxed mb-4">整合所有交付物，WBCSD年会发布</p>
+                <div class="flex items-center gap-2 text-xs text-gray-400">
+                    <i class="fas fa-globe"></i>
+                    <span>7月1日最终发布</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 flex justify-between items-center text-sm text-gray-500 border-t border-white/10 pt-6">
+            <span>绿岸计划® 2026</span>
+            <span class="flex items-center gap-2"><i class="fas fa-lock text-xs"></i> Confidential</span>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: 访谈准备 - 黄世忠 (原第三页) -->
+<div class="slide bg-white relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-green-600 via-green-400 to-blue-500"></div>
+    <div class="absolute top-0 right-0 w-64 h-64 bg-green-50 rounded-full -mr-32 -mt-32"></div>
+    
+    <div class="h-full flex">
+        <!-- 左侧信息栏 -->
+        <div class="w-1/3 bg-gray-50 p-12 flex flex-col justify-between border-r border-gray-100">
+            <div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-green-100 text-green-700 rounded-full text-sm font-medium mb-6">
+                    <i class="fas fa-user-tie"></i>
+                    专家访谈
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-2">黄世忠访谈</h2>
+                <p class="text-gray-500 mb-8">获得项目认可与专业背书</p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-calendar text-green-600 mt-1"></i>
+                        <div>
+                            <p class="text-sm font-medium text-gray-700">计划日期</p>
+                            <p class="text-gray-600">3月10日下午 或 3月11日下午</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-user text-green-600 mt-1"></i>
+                        <div>
+                            <p class="text-sm font-medium text-gray-700">会议牵头</p>
+                            <p class="text-gray-600">许浩然</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-users text-green-600 mt-1"></i>
+                        <div>
+                            <p class="text-sm font-medium text-gray-700">参会人员</p>
+                            <p class="text-gray-600">金冀安、王洁圆、陈明洋</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-green-600 text-white p-6 rounded-xl">
+                <p class="text-sm opacity-90 mb-1">主要目标</p>
+                <p class="font-bold text-lg">获得对本项目的认可和背书</p>
+            </div>
+        </div>
+
+        <!-- 右侧内容 -->
+        <div class="w-2/3 p-12 flex flex-col">
+            <h3 class="text-xl font-bold text-gray-800 mb-6 flex items-center gap-2">
+                <span class="w-8 h-8 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-sm">Q</span>
+                目标问题清单
+            </h3>
+
+            <div class="space-y-6 flex-1">
+                <!-- 一般问题 -->
+                <div class="bg-gradient-to-r from-gray-50 to-white p-6 rounded-xl border-l-4 border-green-500">
+                    <h4 class="font-bold text-gray-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-compass text-green-500"></i>
+                        一般性问题
+                    </h4>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-green-400 mt-2"></span>
+                            <span>今年避免碳排放有哪些最新的要求和动向？</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-green-400 mt-2"></span>
+                            <span>在避免排放核算方面面临的主要挑战是什么？</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-green-400 mt-2"></span>
+                            <span>国网的试点项目是否可以获得黄教授专家意见？</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 技术问题 -->
+                <div class="bg-gradient-to-r from-blue-50 to-white p-6 rounded-xl border-l-4 border-blue-500">
+                    <h4 class="font-bold text-gray-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-cogs text-blue-500"></i>
+                        技术性问题
+                    </h4>
+                    <div class="grid grid-cols-2 gap-3 text-sm text-gray-600">
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-lg shadow-sm">
+                            <i class="fas fa-check-circle text-blue-400"></i>
+                            <span>场景选取是否合适？</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-lg shadow-sm">
+                            <i class="fas fa-check-circle text-blue-400"></i>
+                            <span>核算边界定义注意事项？</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-lg shadow-sm">
+                            <i class="fas fa-check-circle text-blue-400"></i>
+                            <span>参照情景定义注意事项？</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-lg shadow-sm">
+                            <i class="fas fa-check-circle text-blue-400"></i>
+                            <span>解决方案情景选择注意事项？</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: 访谈准备 - WBCSD (原第四页) -->
+<div class="slide bg-gradient-to-br from-slate-900 to-slate-800 text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23009944\' fill-opacity=\'0.05\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
+    
+    <div class="relative z-10 h-full flex flex-col p-16">
+        <div class="flex justify-between items-start mb-12">
+            <div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/20 text-blue-300 rounded-full text-sm font-medium mb-4 border border-blue-500/30">
+                    <i class="fas fa-globe-americas"></i>
+                    国际组织沟通
+                </div>
+                <h2 class="text-4xl font-bold mb-2">WBCSD交流提纲</h2>
+                <p class="text-gray-400">World Business Council for Sustainable Development</p>
+            </div>
+            <div class="text-right">
+                <div class="text-3xl font-bold text-blue-400">3.11-3.12</div>
+                <div class="text-sm text-gray-400">下午或全天</div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 flex-1">
+            <!-- 左侧：会议信息 -->
+            <div class="space-y-6">
+                <div class="bg-white/5 backdrop-blur rounded-2xl p-6 border border-white/10">
+                    <h3 class="text-lg font-bold mb-4 text-blue-300 flex items-center gap-2">
+                        <i class="fas fa-bullseye"></i>
+                        战略目标
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        获得今年WBCSD的年会时间和工作安排，并计划本项目入选<strong class="text-white">年度案例</strong>
+                    </p>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur rounded-2xl p-6 border border-white/10">
+                    <h3 class="text-lg font-bold mb-4 text-green-300 flex items-center gap-2">
+                        <i class="fas fa-users"></i>
+                        参会人员
+                    </h3>
+                    <div class="flex gap-4">
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center text-xs">许</div>
+                            <span class="text-sm">许浩然（牵头）</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center text-xs">金</div>
+                            <span class="text-sm">金冀安</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 rounded-full bg-purple-500/20 flex items-center justify-center text-xs">王</div>
+                            <span class="text-sm">王洁圆</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 rounded-full bg-orange-500/20 flex items-center justify-center text-xs">陈</div>
+                            <span class="text-sm">陈明洋</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧：核心问题 -->
+            <div class="bg-gradient-to-br from-blue-600/20 to-green-600/20 rounded-2xl p-8 border border-white/10">
+                <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                    <i class="fas fa-question-circle text-yellow-400"></i>
+                    核心咨询问题
+                </h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-colors cursor-pointer">
+                        <div class="w-10 h-10 rounded-lg bg-yellow-500/20 text-yellow-400 flex items-center justify-center font-bold shrink-0">1</div>
+                        <div>
+                            <h4 class="font-bold mb-1">声明资格门槛</h4>
+                            <p class="text-sm text-gray-400">通过声明资格门槛1/2/3的注意事项有什么？</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-colors cursor-pointer">
+                        <div class="w-10 h-10 rounded-lg bg-green-500/20 text-green-400 flex items-center justify-center font-bold shrink-0">2</div>
+                        <div>
+                            <h4 class="font-bold mb-1">披露要求</h4>
+                            <p class="text-sm text-gray-400">核算报告披露的时候有哪些必须披露的内容？</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-colors cursor-pointer">
+                        <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold shrink-0">3</div>
+                        <div>
+                            <h4 class="font-bold mb-1">第三方审查</h4>
+                            <p class="text-sm text-gray-400">核算报告是否必须要进行第三方审查（如ISO14071）？</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: 南京总部访谈 (原第五页) -->
+<div class="slide bg-gray-50 relative">
+    <div class="absolute top-0 left-0 w-2 h-full bg-gradient-to-b from-green-500 to-blue-600"></div>
+    
+    <div class="h-full flex flex-col p-12 pl-16">
+        <div class="flex justify-between items-end mb-8">
+            <div>
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="px-3 py-1 bg-green-600 text-white text-xs font-bold rounded">实地调研</div>
+                    <span class="text-gray-400 text-sm">3.23-3.25 任选一天</span>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">国网江苏南京总部访谈</h2>
+                <p class="text-gray-500 mt-1">深度了解业务现状与数据基础</p>
+            </div>
+            <div class="flex gap-3">
+                <div class="text-center px-4 py-2 bg-white rounded-lg shadow-sm border border-gray-200">
+                    <div class="text-xs text-gray-500">牵头人</div>
+                    <div class="font-bold text-green-600">许浩然</div>
+                </div>
+                <div class="text-center px-4 py-2 bg-white rounded-lg shadow-sm border border-gray-200">
+                    <div class="text-xs text-gray-500">参会</div>
+                    <div class="font-bold text-gray-700 text-sm">金冀安、王洁圆、陈明洋</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-6 flex-1">
+            <!-- 第一部分 -->
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800">第一部分：项目整体情况</h3>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li class="flex items-start gap-2"><span class="text-blue-400 mt-1">•</span>气候贡献战略定位和目标</li>
+                    <li class="flex items-start gap-2"><span class="text-blue-400 mt-1">•</span>气候相关项目成功案例</li>
+                    <li class="flex items-start gap-2"><span class="text-blue-400 mt-1">•</span>碳资产管理组织架构</li>
+                    <li class="flex items-start gap-2"><span class="text-blue-400 mt-1">•</span>避免排放核算项目期望</li>
+                </ul>
+            </div>
+
+            <!-- 第二部分 -->
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow row-span-2">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800">第二部分：场景探讨</h3>
+                </div>
+                <div class="space-y-3">
+                    <div class="p-3 bg-green-50 rounded-lg border-l-3 border-green-400">
+                        <h4 class="font-bold text-green-800 text-sm mb-1">智慧能源管理平台</h4>
+                        <p class="text-xs text-gray-600">覆盖范围、负荷预测准确率、需求响应能力</p>
+                    </div>
+                    <div class="p-3 bg-blue-50 rounded-lg border-l-3 border-blue-400">
+                        <h4 class="font-bold text-blue-800 text-sm mb-1">电动汽车充电网络</h4>
+                        <p class="text-xs text-gray-600">设施布局、V2G技术应用、用户行为数据</p>
+                    </div>
+                    <div class="p-3 bg-yellow-50 rounded-lg border-l-3 border-yellow-400">
+                        <h4 class="font-bold text-yellow-800 text-sm mb-1">分布式光伏并网</h4>
+                        <p class="text-xs text-gray-600">推进情况、逆变器技术、消纳率与收益</p>
+                    </div>
+                    <div class="p-3 bg-purple-50 rounded-lg border-l-3 border-purple-400">
+                        <h4 class="font-bold text-purple-800 text-sm mb-1">储能系统应用</h4>
+                        <p class="text-xs text-gray-600">装机容量、调峰效果、投资回报</p>
+                    </div>
+                    <div class="p-3 bg-orange-50 rounded-lg border-l-3 border-orange-400">
+                        <h4 class="font-bold text-orange-800 text-sm mb-1">能效提升改造</h4>
+                        <p class="text-xs text-gray-600">实施情况、能耗对比、投资收益</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 第三部分 -->
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-600 flex items-center justify-center">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800">第三部分：数据与系统</h3>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li class="flex items-start gap-2"><span class="text-purple-400 mt-1">•</span>现有数据系统与质量情况</li>
+                    <li class="flex items-start gap-2"><span class="text-purple-400 mt-1">•</span>财务系统与碳核算对接</li>
+                    <li class="flex items-start gap-2"><span class="text-purple-400 mt-1">•</span>数据收集存储分析流程</li>
+                    <li class="flex items-start gap-2"><span class="text-purple-400 mt-1">•</span>未来系统建设计划</li>
+                </ul>
+            </div>
+
+            <!-- 第四部分 -->
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow col-span-2">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-red-100 text-red-600 flex items-center justify-center">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800">第四部分：挑战与建议</h3>
+                </div>
+                <div class="grid grid-cols-3 gap-4 text-sm">
+                    <div class="flex items-center gap-2 text-gray-600">
+                        <i class="fas fa-check text-red-400"></i>
+                        <span>避免排放核算主要挑战</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-600">
+                        <i class="fas fa-check text-red-400"></i>
+                        <span>项目实施建议与期望</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-600">
+                        <i class="fas fa-check text-red-400"></i>
+                        <span>需要总部提供的支持资源</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6-10: 五大场景 (原第6-10页) -->
+<!-- 场景1: 智慧能源管理平台 -->
+<div class="slide bg-gradient-to-br from-gray-900 to-gray-800 text-white relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-green-600/10 to-transparent"></div>
+    <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/20 to-transparent"></div>
+    
+    <div class="relative z-10 h-full flex">
+        <!-- 左侧主内容 -->
+        <div class="w-2/3 p-16 flex flex-col">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-2xl shadow-lg shadow-green-500/30">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div>
+                    <div class="text-green-400 text-sm font-medium mb-1">场景 01</div>
+                    <h2 class="text-3xl font-bold">智慧能源管理平台</h2>
+                </div>
+                <div class="ml-auto px-4 py-2 bg-white/10 rounded-full text-xs backdrop-blur">
+                    <i class="fas fa-award text-yellow-400 mr-2"></i>
+                    2025年国家电网科技进步奖
+                </div>
+            </div>
+
+            <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                通过数字化平台实现负荷预测、需求响应和分布式能源优化调度，显著提升电网运行效率。
+            </p>
+
+            <div class="formula-box rounded-xl p-6 mb-6">
+                <h3 class="text-green-400 font-bold mb-3 flex items-center gap-2">
+                    <i class="fas fa-calculator"></i>
+                    核算公式
+                </h3>
+                <div class="text-2xl font-mono mb-4 text-center bg-black/20 py-4 rounded-lg">
+                    AE = (E<sub class="text-sm">Baseline</sub> - E<sub class="text-sm">Solution</sub>) × T × P
+                </div>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                    <div><span class="text-green-400 font-bold">E<sub class="text-xs">Baseline</sub></span> = 传统调度模式电网损耗率（%）</div>
+                    <div><span class="text-green-400 font-bold">E<sub class="text-xs">Solution</sub></span> = 智慧平台优化后损耗率（%）</div>
+                    <div><span class="text-green-400 font-bold">T</span> = 运行时间（小时/年）</div>
+                    <div><span class="text-green-400 font-bold">P</span> = 平台覆盖电网容量（MW）</div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white/5 rounded-lg p-4 border border-white/10">
+                    <h4 class="font-bold text-gray-400 text-sm mb-2">基准情景</h4>
+                    <p class="text-sm">传统人工调度模式下的电网损耗与备用容量</p>
+                </div>
+                <div class="bg-green-500/10 rounded-lg p-4 border border-green-500/30">
+                    <h4 class="font-bold text-green-400 text-sm mb-2">解决方案情景</h4>
+                    <p class="text-sm">智慧平台优化后的运行效率</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧数据需求 -->
+        <div class="w-1/3 bg-black/20 backdrop-blur p-8 flex flex-col justify-center border-l border-white/10">
+            <h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+                <i class="fas fa-clipboard-list text-green-400"></i>
+                数据需求清单
+            </h3>
+            <div class="space-y-4">
+                <div class="flex items-center gap-3 p-3 bg-white/5 rounded-lg">
+                    <i class="fas fa-database text-green-400"></i>
+                    <span class="text-sm">历史损耗数据</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white/5 rounded-lg">
+                    <i class="fas fa-chart-line text-green-400"></i>
+                    <span class="text-sm">平台优化效果报告</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white/5 rounded-lg">
+                    <i class="fas fa-server text-green-400"></i>
+                    <span class="text-sm">覆盖容量数据</span>
+                </div>
+            </div>
+            
+            <div class="mt-8 p-4 bg-green-500/20 rounded-lg border border-green-500/30">
+                <p class="text-xs text-green-300 text-center">
+                    <i class="fas fa-info-circle mr-1"></i>
+                    核心指标：电网损耗率降低幅度
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 场景2: 电动汽车充电网络 -->
+<div class="slide bg-white relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-500 to-green-500"></div>
+    <div class="absolute top-0 right-0 w-96 h-96 bg-blue-100 rounded-full -mr-48 -mt-48 opacity-50"></div>
+    
+    <div class="h-full flex flex-col p-12">
+        <div class="flex items-center justify-between mb-6">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-2xl text-white shadow-lg">
+                    <i class="fas fa-charging-station"></i>
+                </div>
+                <div>
+                    <div class="text-blue-600 text-sm font-bold mb-1">场景 02</div>
+                    <h2 class="text-3xl font-bold text-gray-800">电动汽车充电网络</h2>
+                </div>
+            </div>
+            <div class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium border border-blue-200">
+                江苏电动汽车智能充电网络典型案例
+            </div>
+        </div>
+
+        <p class="text-gray-600 mb-6 max-w-3xl">
+            车网互动(V2G)技术实现电网调峰与新能源消纳，通过电动车替代燃油车及V2G调峰实现双重减排。
+        </p>
+
+        <div class="grid grid-cols-2 gap-6 flex-1">
+            <!-- 左侧公式 -->
+            <div class="space-y-4">
+                <div class="bg-gradient-to-br from-blue-50 to-white rounded-xl p-6 border border-blue-100">
+                    <h3 class="text-blue-800 font-bold mb-4 flex items-center gap-2">
+                        <i class="fas fa-calculator"></i>
+                        核算公式
+                    </h3>
+                    <div class="text-xl font-mono mb-4 text-center bg-white p-4 rounded-lg border border-blue-200 text-blue-900">
+                        AE = (E<sub class="text-sm">Vehicle</sub> + E<sub class="text-sm">Grid</sub>)
+                    </div>
+                    
+                    <div class="space-y-3 text-sm">
+                        <div class="bg-white p-3 rounded-lg border-l-4 border-blue-400">
+                            <p class="font-bold text-gray-700 mb-1">E<sub class="text-xs">Vehicle</sub> = (F<sub class="text-xs">Baseline</sub> - F<sub class="text-xs">EV</sub>) × D × V</p>
+                            <p class="text-xs text-gray-500 mt-1">燃油车替代减排</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-lg border-l-4 border-green-400">
+                            <p class="font-bold text-gray-700 mb-1">E<sub class="text-xs">Grid</sub> = (P<sub class="text-xs">Peak</sub> - P<sub class="text-xs">Optimized</sub>) × T × I<sub class="text-xs">Grid</sub></p>
+                            <p class="text-xs text-gray-500 mt-1">V2G调峰减排（使用边际排放因子）</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-4">
+                    <h4 class="text-yellow-800 font-bold text-sm mb-2 flex items-center gap-2">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        关键注意事项
+                    </h4>
+                    <ul class="text-xs text-yellow-700 space-y-1">
+                        <li>• 避免V2G调峰与新能源消纳减排重复计算</li>
+                        <li>• 必须使用边际排放因子而非平均排放因子</li>
+                        <li>• 按WBCSD框架仅核算使用阶段排放差异</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 右侧数据与情景 -->
+            <div class="space-y-4">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-50 rounded-xl p-5 border border-gray-200">
+                        <h4 class="font-bold text-gray-500 text-sm mb-3 flex items-center gap-2">
+                            <i class="fas fa-history"></i>
+                            基准情景
+                        </h4>
+                        <p class="text-sm text-gray-700">传统化石燃料汽车碳排放</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-xl p-5 border border-blue-200">
+                        <h4 class="font-bold text-blue-600 text-sm mb-3 flex items-center gap-2">
+                            <i class="fas fa-check-circle"></i>
+                            解决方案情景
+                        </h4>
+                        <p class="text-sm text-gray-700">电动汽车替代 + V2G调峰</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border border-gray-200 shadow-sm flex-1">
+                    <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-database text-blue-500"></i>
+                        数据需求
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <span class="text-sm text-gray-700">充电量数据</span>
+                            <i class="fas fa-bolt text-yellow-500"></i>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <span class="text-sm text-gray-700">V2G调峰效果</span>
+                            <i class="fas fa-chart-line text-blue-500"></i>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <span class="text-sm text-gray-700">电动汽车替代数量</span>
+                            <i class="fas fa-car text-green-500"></i>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                            <span class="text-sm text-gray-700">边际排放因子</span>
+                            <i class="fas fa-industry text-gray-500"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 场景3: 分布式光伏 -->
+<div class="slide bg-gradient-to-br from-orange-50 to-white relative">
+    <div class="absolute top-0 left-0 w-2 h-full bg-gradient-to-b from-yellow-400 to-orange-500"></div>
+    
+    <div class="h-full flex">
+        <div class="w-1/3 bg-gradient-to-br from-orange-500 to-yellow-500 text-white p-12 flex flex-col justify-between">
+            <div>
+                <div class="text-white/80 text-sm font-medium mb-2">场景 03</div>
+                <h2 class="text-3xl font-bold mb-4">分布式光伏并网</h2>
+                <p class="text-white/90 text-sm leading-relaxed">
+                    通过先进逆变器技术提升分布式光伏并网效率，实现就近消纳。
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="bg-white/20 backdrop-blur rounded-lg p-4">
+                    <i class="fas fa-sun text-3xl mb-2"></i>
+                    <p class="text-sm font-bold">江苏光伏推进项目</p>
+                    <p class="text-xs opacity-80">典型案例</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-2/3 p-12 flex flex-col">
+            <div class="formula-box rounded-xl p-6 mb-6 bg-white">
+                <h3 class="text-orange-600 font-bold mb-4 flex items-center gap-2">
+                    <i class="fas fa-calculator"></i>
+                    核算公式
+                </h3>
+                <div class="text-2xl font-mono mb-6 text-center text-gray-800 bg-orange-50 py-4 rounded-lg border border-orange-200">
+                    AE = Q × (I<sub class="text-base">Grid</sub> - I<sub class="text-base">PV</sub>) × (1 - L<sub class="text-base">Distribution</sub>)
+                </div>
+                
+                <div class="grid grid-cols-2 gap-4 text-sm">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                        <span class="text-gray-600">Q = 分布式光伏发电量（kWh）</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                        <span class="text-gray-600">I<sub class="text-xs">Grid</sub> = 电网平均排放因子</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                        <span class="text-gray-600">I<sub class="text-xs">PV</sub> = 光伏排放因子</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                        <span class="text-gray-600">L<sub class="text-xs">Distribution</sub> = 输配电损耗率</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-6 flex-1">
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <h4 class="font-bold text-gray-500 mb-4 flex items-center gap-2">
+                        <i class="fas fa-exchange-alt"></i>
+                        情景对比
+                    </h4>
+                    <div class="space-y-3">
+                        <div class="p-3 bg-gray-50 rounded-lg">
+                            <span class="text-xs text-gray-500 block mb-1">基准情景</span>
+                            <span class="text-sm font-medium text-gray-700">传统集中式发电 + 输配电损耗</span>
+                        </div>
+                        <div class="p-3 bg-orange-50 rounded-lg border border-orange-100">
+                            <span class="text-xs text-orange-600 block mb-1">解决方案情景</span>
+                            <span class="text-sm font-medium text-orange-700">分布式光伏就近消纳</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <h4 class="font-bold text-gray-500 mb-4 flex items-center gap-2">
+                        <i class="fas fa-clipboard-check"></i>
+                        数据需求
+                    </h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-solar-panel text-yellow-500"></i>
+                            光伏装机容量
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-bolt text-yellow-500"></i>
+                            发电量数据
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-plug text-yellow-500"></i>
+                            并网效率报告
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 场景4: 储能系统 -->
+<div class="slide bg-slate-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(99,102,241,0.1),transparent_50%)]"></div>
+    
+    <div class="relative z-10 h-full flex flex-col p-16">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center text-2xl shadow-lg shadow-purple-500/30">
+                    <i class="fas fa-battery-full"></i>
+                </div>
+                <div>
+                    <div class="text-purple-400 text-sm font-medium mb-1">场景 04</div>
+                    <h2 class="text-3xl font-bold">储能系统应用</h2>
+                </div>
+            </div>
+            <div class="px-4 py-2 bg-purple-500/20 text-purple-300 rounded-full text-sm border border-purple-500/30">
+                <i class="fas fa-award mr-2"></i>
+                2024年江苏省科技进步奖
+            </div>
+        </div>
+
+        <p class="text-gray-400 mb-8 max-w-2xl">
+            电网侧储能系统平抑新能源波动，提升消纳能力，减少弃风弃光和调峰火电需求。
+        </p>
+
+        <div class="grid grid-cols-3 gap-6 flex-1">
+            <!-- 公式 -->
+            <div class="col-span-2 bg-white/5 backdrop-blur rounded-2xl p-8 border border-white/10">
+                <h3 class="text-purple-400 font-bold mb-6 flex items-center gap-2">
+                    <i class="fas fa-function"></i>
+                    核算公式
+                </h3>
+                <div class="text-3xl font-mono mb-8 text-center bg-black/20 py-6 rounded-xl border border-white/10">
+                    AE = (E<sub class="text-lg">Curtailed</sub> + E<sub class="text-lg">Peaking</sub>) - E<sub class="text-lg">Storage</sub>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-4 text-sm">
+                    <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4">
+                        <p class="text-red-400 font-bold mb-1">E<sub class="text-xs">Curtailed</sub></p>
+                        <p class="text-gray-400 text-xs">弃风弃光量 × I<sub class="text-xs">Grid</sub></p>
+                    </div>
+                    <div class="bg-orange-500/10 border border-orange-500/30 rounded-lg p-4">
+                        <p class="text-orange-400 font-bold mb-1">E<sub class="text-xs">Peaking</sub></p>
+                        <p class="text-gray-400 text-xs">调峰火电发电量 × I<sub class="text-xs">Peaking</sub></p>
+                    </div>
+                    <div class="bg-blue-500/10 border border-blue-500/30 rounded-lg p-4">
+                        <p class="text-blue-400 font-bold mb-1">E<sub class="text-xs">Storage</sub></p>
+                        <p class="text-gray-400 text-xs">储能系统损耗 × I<sub class="text-xs">Grid</sub></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 数据需求 -->
+            <div class="space-y-4">
+                <div class="bg-white/5 rounded-xl p-6 border border-white/10 h-full">
+                    <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+                        <i class="fas fa-database text-purple-400"></i>
+                        数据需求
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-battery-three-quarters text-purple-400"></i>
+                            <span class="text-sm">储能装机数据</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-exchange-alt text-purple-400"></i>
+                            <span class="text-sm">充放电记录</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-wind text-purple-400"></i>
+                            <span class="text-sm">弃风弃光统计</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-white/10">
+                        <h4 class="text-sm font-bold text-gray-400 mb-3">情景定义</h4>
+                        <div class="space-y-2 text-xs">
+                            <p class="text-gray-500"><span class="text-red-400">基准：</span>弃风弃光 + 调峰火电</p>
+                            <p class="text-gray-500"><span class="text-green-400">方案：</span>储能系统优化调度</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 场景5: 能效提升 -->
+<div class="slide bg-gradient-to-br from-emerald-50 to-teal-50 relative">
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-emerald-100/50 to-transparent"></div>
+    
+    <div class="h-full flex flex-col p-12 relative z-10">
+        <div class="flex items-center gap-4 mb-6">
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-2xl text-white shadow-lg">
+                <i class="fas fa-leaf"></i>
+            </div>
+            <div>
+                <div class="text-emerald-600 text-sm font-bold mb-1">场景 05</div>
+                <h2 class="text-3xl font-bold text-gray-800">能效提升改造</h2>
+            </div>
+            <div class="ml-auto px-4 py-2 bg-emerald-100 text-emerald-700 rounded-full text-sm font-medium">
+                江苏工业企业能效提升项目
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 flex-1">
+            <div class="space-y-6">
+                <p class="text-gray-600 leading-relaxed">
+                    通过电能替代和节能改造降低工业用户碳排放，实现多设备类型的综合能效提升。
+                </p>
+
+                <div class="bg-white rounded-xl p-6 shadow-md border border-emerald-100">
+                    <h3 class="text-emerald-700 font-bold mb-4 flex items-center gap-2">
+                        <i class="fas fa-calculator"></i>
+                        核算公式
+                    </h3>
+                    <div class="text-xl font-mono mb-4 text-center bg-emerald-50 py-4 rounded-lg text-emerald-900 border border-emerald-200">
+                        AE = Σ[(E<sub class="text-sm">Baseline_i</sub> - E<sub class="text-sm">Solution_i</sub>) × Q<sub class="text-sm">i</sub>]
+                    </div>
+                    <p class="text-xs text-gray-500 text-center">第i类设备的能耗差异 × 年处理量</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                        <h4 class="font-bold text-gray-500 text-sm mb-2">基准情景</h4>
+                        <p class="text-sm text-gray-700">传统高耗能设备碳排放</p>
+                    </div>
+                    <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-200">
+                        <h4 class="font-bold text-emerald-700 text-sm mb-2">解决方案情景</h4>
+                        <p class="text-sm text-emerald-800">高效电能设备替代</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-8 shadow-lg border border-emerald-100">
+                <h3 class="text-lg font-bold text-gray-800 mb-6 flex items-center gap-2">
+                    <i class="fas fa-clipboard-list text-emerald-500"></i>
+                    数据需求清单
+                </h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-sm">改造前后能耗对比</h4>
+                            <p class="text-xs text-gray-500 mt-1">各类型设备能耗基线与实际运行数据</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center shrink-0">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-sm">设备运行数据</h4>
+                            <p class="text-xs text-gray-500 mt-1">运行时长、负荷率、维护记录等</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-purple-100 text-purple-600 flex items-center justify-center shrink-0">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 text-sm">产品产量</h4>
+                            <p class="text-xs text-gray-500 mt-1">各生产线年产量统计数据</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 p-4 bg-emerald-50 rounded-xl border border-emerald-200">
+                    <p class="text-xs text-emerald-800 text-center">
+                        <i class="fas fa-info-circle mr-1"></i>
+                        适用于多行业工业用户综合能效改造场景
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 11: 方法论 (原第11页) -->
+<div class="slide bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z\' fill=\'%23009944\' fill-opacity=\'0.03\' fill-rule=\'evenodd\'/%3E%3C/svg%3E')]"></div>
+    
+    <div class="relative z-10 h-full flex flex-col p-16">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">WBCSD五步法核算方法论</h2>
+            <p class="text-gray-400">遵循WBCSD《避免排放核算与报告指南v2.0》及IEC 63372:2024国际标准</p>
+        </div>
+
+        <div class="flex-1 flex items-center">
+            <div class="w-full grid grid-cols-5 gap-4">
+                <!-- 步骤1&2 -->
+                <div class="relative group">
+                    <div class="bg-gradient-to-b from-blue-500 to-blue-700 rounded-2xl p-6 h-full transform group-hover:-translate-y-2 transition-transform">
+                        <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center text-xl font-bold mb-4">1&2</div>
+                        <h3 class="font-bold text-lg mb-2">确定范围与参照情景</h3>
+                        <p class="text-sm text-blue-100 leading-relaxed">明确核算年份和系统边界，基于历史数据和行业基准，保守设定基准参照情景</p>
+                        <div class="mt-4 pt-4 border-t border-white/20">
+                            <i class="fas fa-crosshairs text-2xl opacity-50"></i>
+                        </div>
+                    </div>
+                    <div class="absolute -right-2 top-1/2 transform -translate-y-1/2 z-10 text-blue-400 text-2xl">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <!-- 步骤3&4 -->
+                <div class="relative group">
+                    <div class="bg-gradient-to-b from-green-500 to-green-700 rounded-2xl p-6 h-full transform group-hover:-translate-y-2 transition-transform">
+                        <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center text-xl font-bold mb-4">3&4</div>
+                        <h3 class="font-bold text-lg mb-2">数据填充与核算</h3>
+                        <p class="text-sm text-green-100 leading-relaxed">代入精准能耗数据和电网排放因子，分别计算解决方案情景与参照情景的排放量</p>
+                        <div class="mt-4 pt-4 border-t border-white/20">
+                            <i class="fas fa-database text-2xl opacity-50"></i>
+                        </div>
+                    </div>
+                    <div class="absolute -right-2 top-1/2 transform -translate-y-1/2 z-10 text-green-400 text-2xl">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+
+                <!-- 步骤5 -->
+                <div class="relative group">
+                    <div class="bg-gradient-to-b from-purple-500 to-purple-700 rounded-2xl p-6 h-full transform group-hover:-translate-y-2 transition-transform">
+                        <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center text-xl font-bold mb-4">5</div>
+                        <h3 class="font-bold text-lg mb-2">贡献正当性验证</h3>
+                        <p class="text-sm text-purple-100 leading-relaxed">收集运行记录、用户反馈等关键证据，完成气候贡献的正当性论证</p>
+                        <div class="mt-4 pt-4 border-t border-white/20">
+                            <i class="fas fa-check-double text-2xl opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 核心原则 -->
+                <div class="col-span-2 bg-white/5 backdrop-blur rounded-2xl p-6 border border-white/10 ml-4">
+                    <h3 class="text-xl font-bold mb-4 text-yellow-400 flex items-center gap-2">
+                        <i class="fas fa-shield-alt"></i>
+                        核心原则
+                    </h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="flex items-start gap-2 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-balance-scale text-yellow-400 mt-1"></i>
+                            <div>
+                                <p class="font-bold text-sm">保守性原则</p>
+                                <p class="text-xs text-gray-400">基准情景反映最可能情况</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-eye text-blue-400 mt-1"></i>
+                            <div>
+                                <p class="font-bold text-sm">透明性原则</p>
+                                <p class="text-xs text-gray-400">清晰展示数据来源假设</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-equals text-green-400 mt-1"></i>
+                            <div>
+                                <p class="font-bold text-sm">一致性原则</p>
+                                <p class="text-xs text-gray-400">统一方法论和数据源</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2 p-3 bg-white/5 rounded-lg">
+                            <i class="fas fa-search text-purple-400 mt-1"></i>
+                            <div>
+                                <p class="font-bold text-sm">可验证性原则</p>
+                                <p class="text-xs text-gray-400">提供完整证据链</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 12: 财务价值映射 (原第12页) -->
+<div class="slide bg-white relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-green-500 via-blue-500 to-purple-500"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-gradient-to-tl from-green-100 to-transparent rounded-full -mr-48 -mb-48"></div>
+    
+    <div class="h-full flex flex-col p-12">
+        <div class="mb-8">
+            <h2 class="text-4xl font-bold text-gray-800 mb-2">财务价值映射</h2>
+            <p class="text-gray-500">构建避免排放与财务的五大影响映射关系，将环境价值转化为财务语言</p>
+        </div>
+
+        <div class="grid grid-cols-5 gap-4 flex-1">
+            <!-- 1 -->
+            <div class="bg-gradient-to-b from-blue-50 to-white rounded-2xl p-6 border border-blue-100 hover:shadow-xl transition-all group cursor-pointer">
+                <div class="w-14 h-14 rounded-2xl bg-blue-500 text-white flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="font-bold text-gray-800 mb-3 text-lg">供应商选择优势</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-4">基于范围3排放的采购决策，优先选择低排放供应商</p>
+                <div class="pt-4 border-t border-blue-100">
+                    <span class="text-xs text-blue-600 font-medium">竞争优势</span>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-gradient-to-b from-green-50 to-white rounded-2xl p-6 border border-green-100 hover:shadow-xl transition-all group cursor-pointer">
+                <div class="w-14 h-14 rounded-2xl bg-green-500 text-white flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="font-bold text-gray-800 mb-3 text-lg">企业价值评估</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-4">识别高潜力避免排放企业，优化投资决策</p>
+                <div class="pt-4 border-t border-green-100">
+                    <span class="text-xs text-green-600 font-medium">提升估值</span>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-gradient-to-b from-purple-50 to-white rounded-2xl p-6 border border-purple-100 hover:shadow-xl transition-all group cursor-pointer">
+                <div class="w-14 h-14 rounded-2xl bg-purple-500 text-white flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <h3 class="font-bold text-gray-800 mb-3 text-lg">资本配置优化</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-4">将避免排放纳入CAPEX审批，提升绿色ROI</p>
+                <div class="pt-4 border-t border-purple-100">
+                    <span class="text-xs text-purple-600 font-medium">投资回报</span>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="bg-gradient-to-b from-orange-50 to-white rounded-2xl p-6 border border-orange-100 hover:shadow-xl transition-all group cursor-pointer">
+                <div class="w-14 h-14 rounded-2xl bg-orange-500 text-white flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <h3 class="font-bold text-gray-800 mb-3 text-lg">现金流韧性</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-4">量化成本节约，申请政府绿色补贴</p>
+                <div class="pt-4 border-t border-orange-100">
+                    <span class="text-xs text-orange-600 font-medium">可预测性</span>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="bg-gradient-to-b from-red-50 to-white rounded-2xl p-6 border border-red-100 hover:shadow-xl transition-all group cursor-pointer">
+                <div class="w-14 h-14 rounded-2xl bg-red-500 text-white flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="font-bold text-gray-800 mb-3 text-lg">风险管理提升</h3>
+                <p class="text-sm text-gray-600 leading-relaxed mb-4">降低合规成本，应对碳关税，争取更低融资利率</p>
+                <div class="pt-4 border-t border-red-100">
+                    <span class="text-xs text-red-600 font-medium">风险缓释</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 bg-gradient-to-r from-gray-800 to-gray-900 rounded-xl p-6 text-white flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <i class="fas fa-lightbulb text-yellow-400 text-2xl"></i>
+                <p class="text-lg">通过五大财务影响分析，将避免排放的价值从<span class="text-green-400 font-bold">"环境叙事"</span>转化为<span class="text-blue-400 font-bold">"财务语言"</span></p>
+            </div>
+            <i class="fas fa-arrow-right text-gray-400 text-xl"></i>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
